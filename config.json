@@ -1,0 +1,35 @@
+{
+  "embed": {
+    "title": "\ud83c\udf9f Ticket Panel",
+    "description": "\u2726 Choose the type of ticket you want to create.\\n\\n\u2022 **Middleman** \u2192 Request a trade middleman\\n\u2022 **Support** \u2192 Ask for help or questions\\n\u2022 **Report** \u2192 Report a user or issue\\n\\n\ud83c\udf38 Staff will assist you as soon as possible.",
+    "color": "0x9b59b6",
+    "footer": "Ticket System Bot",
+    "image": "https://your-image-link.png"
+  },
+  "categories": {
+    "middleman": {
+      "label": "\ud83c\udfab Middleman",
+      "style": "primary",
+      "roles_to_ping": [
+        123456789012345678
+      ],
+      "message": "Hello {user} {roles}\\n\\nPlease describe your trade details.\\nA middleman will assist you soon."
+    },
+    "support": {
+      "label": "\ud83d\udee0 Support",
+      "style": "success",
+      "roles_to_ping": [
+        234567890123456789
+      ],
+      "message": "Hello {user} {roles}\\n\\nPlease explain your issue.\\nSupport team will help shortly."
+    },
+    "report": {
+      "label": "\u26a0 Report",
+      "style": "danger",
+      "roles_to_ping": [
+        345678901234567890
+      ],
+      "message": "Hello {user} {roles}\\n\\nPlease provide evidence and details about your report."
+    }
+  }
+}
